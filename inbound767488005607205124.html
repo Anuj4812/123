@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title></title>
+<style>
+  body {
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#FF8C8C, #FF4343, #FF0000 );
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;#FFC0C0
+    gap: 2rem;
+    background-size: 500%;
+    animation-name: Animate;
+    animation-duration: 9s;
+    animation-iteration-count: infinite;
+    
+  }
+  @keyframes Animate {
+    0%{
+      background-position:top left;
+    }
+    50%{
+      background-position:  right;
+    }
+    100%{
+      background-position: top left;
+    }
+  }
+  .container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem 3rem;
+    border-radius: 100px 100px;
+    align-items: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 320px;
+    backdrop-filter: blur(20px);
+    animation-name: huhh;
+    animation-duration: 1s;
+  }
+  @keyframes huhh{
+    0%{
+      transform: translateY(-100px);
+    }
+  }
+  h1 {
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+  }
+  input[type="type"] {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    outline: none;
+    transform: translateX(-15px);
+    transition: all 0.3s;
+  }
+
+  input:focus{
+    border: 2px solid #B7B7B7;
+    
+    background-color: #BABABA;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+  }
+  button {
+    margin-top: 1.5rem;
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 20px;
+    background-color: #93FFB7;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 175, 58, 9);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-left: 0.5rem;
+    transition: all 0.5s;
+    
+  }
+  button:hover {
+    background-color: #81FFAB;
+    transform: translateY(-2px);
+    scale: 1.1;
+  }
+  button:active{
+    transition: background 0.4s;
+    background-color: #FFFFFF ;
+    color:#000000;
+    
+  }
+  #enterButton {
+    display: none;
+  }
+  .info-text {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #dcd6f7;
+    min-height: 1.3em;
+  }
+  .info-text.correct {
+    color: #40C400; /* green */
+  }
+  .info-text.incorrect {
+    color: #FF0000; /* red */
+  }
+  .balloon-container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+  }
+/* .balloon {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    cursor: pointer;
+    animation: slideUpLoop 7s linear infinite;
+    display: flexbox;
+  }
+   .balloon::after {
+    content: '';
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    width: 4px;
+    height: 40px;
+    background: transparent;
+    transform-origin: top center;
+    border-radius: 2px;
+    filter: drop-shadow(0 2px 1px rgba(0,0,0,0.2));
+    animation-name: waveString;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+  }
+  /* Balloon colors */
+  /*.pink {
+    background: radial-gradient(circle at 30% 30%, #ff85b3, #d94e7c);
+    box-shadow: inset -10px -10px 20px rgba(255, 182, 193, 0.7);
+    animation-delay: 0s;
+    transform: translateY(-100px);
+  }
+  .red {
+    background: radial-gradient(circle at 30% 30%, #ff4c4c, #b22222);
+    box-shadow: inset -10px -10px 20px rgba(255, 99, 71, 0.7);
+    animation-delay: 1.5s;
+    transform: translateY(-100px);
+  }
+  .cyan {
+    background: radial-gradient(circle at 30% 30%, #4dd0e1, #008b8b);
+    transform: translateY(-100px);
+  }
+  
+  /* Animations */
+ /* @keyframes slideUpLoop {
+    0% {
+      transform: translateY(100vh) scale(1.1);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-150vh) scale(0.7);
+      opacity: 0;
+    }
+  }
+  @keyframes waveString {
+    0%{
+      background: black;
+    }, 100% {
+      background: black;
+      transform: rotate(0deg); }
+    25% {
+      background: black;
+      transform: rotate(10deg); }
+    50% { 
+      background: black;
+      transform: rotate(0deg); }
+    75% {
+      background: black;
+      transform: rotate(-10deg); }
+  }*/
+</style>
+</head>
+<body>
+  <div class="container" role="main">
+    <h1>Enter Your Name</h1>
+    <p>(Please don't leave any space after your name)</p><br>
+    <input type="type" id="passwordInput" aria-label="Password input" placeholder="Enter Here " />
+    <div>
+      <button id="checkButton">
+        Check
+        </button>
+        <a href="/1.html">
+      <button id="enterButton" href="1.html">
+        Enter
+      </button>
+        </a>
+    </div>
+    <div class="info-text" id="infoText" aria-live="polite"></div>
+  </div>
+  <!--<div class="balloon-container" aria-label="Balloons">
+    <div class="balloon pink" aria-label="pink balloon" style="animation-delay: 0s;"></div>
+    <div class="balloon pink" aria-label="pink balloon" style="animation-delay: 0.5s;"></div>
+    <div class="balloon red" aria-label="red balloon" style="animation-delay: 1.5s;"></div>
+    <div class="balloon red" aria-label="red balloon" style="animation-delay: 2s;"></div>
+    <div class="balloon cyan" aria-label="cyan balloon" style="animation-delay: 3s;"></div>
+    <div class="balloon cyan" aria-label="cyan balloon" style="animation-delay: 3.5s;"></div> --->
+  </div>
+  <script>
+    (function() {
+      const correctPassword = "Pratha";
+      const input = document.getElementById('passwordInput');
+      const checkButton = document.getElementById('checkButton');
+      const enterButton = document.getElementById('enterButton');
+      const infoText = document.getElementById('infoText');
+
+      checkButton.addEventListener('click', () => {
+        if (input.value === correctPassword) {
+          infoText.textContent = `Ohh! it's youu!`;
+          infoText.classList.remove('incorrect');
+          infoText.classList.add('correct');
+          enterButton.style.display = 'inline-block';
+        } else {
+          infoText.textContent = 'Invalid Name';
+          infoText.classList.remove('correct');
+          infoText.classList.add('incorrect');
+          enterButton.style.display = 'none';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
